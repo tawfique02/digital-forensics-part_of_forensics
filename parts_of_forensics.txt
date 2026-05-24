@@ -1,0 +1,7 @@
+1. Computer forensics
+2. Network forenics 
+3. Multimedia forensics 
+4. Mobile forensics 
+5. Memory  forensics 
+6. Cloud forensics 
+7. Email forensics 
